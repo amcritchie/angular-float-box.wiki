@@ -20,12 +20,6 @@ Open the new directory's `name-of-gem.gemspec` file. and update the TODOs
   spec.license       = "MIT"
 ```
 
-In the `.specgem` you will also want to update the `allowed_push_host` to where you where you will be pushing your gem for publishing.
-
-```gemspec
-spec.metadata['allowed_push_host'] = "https://rubygems.org"
-```
-
 ## lib/
 
 Your core ruby code will live in the `lib/` folder.  Your app will start with a `lib/angular/float/box/version.rb` and a `lib/angular/float/box.rb`.  You will notice that hyphens in your gems name, e.g., "angular-float-box", are interpreted as sub-folders.  I don't like this structure, so I will be changing the path to my `version.rb` to `lib/float-box-angular/version.rb` and similarly change the path to my `box.rb` to `lib/angular-float-box.rb`.  If you **didn't** decide to change the folder name structure like I just did, you can ignore this next section.
@@ -125,3 +119,26 @@ To require the minified version of the gem's assets, just add the `.min` extenti
 ```
 
 ## Publish Gem
+
+### Choosing a Publisher
+In the `.specgem` update the `allowed_push_host` to where you where you will be pushing your gem for publishing.  For this example, we will be publishing to [rubygems.org](rubygems.org).
+
+```gemspec
+spec.metadata['allowed_push_host'] = "https://rubygems.org"
+```
+
+### Build the Gem
+
+```bash
+$ gem build angular-float-box.gemspec 
+```
+
+### Push Gem
+
+```bash
+$ gem push angular-float-box-0.1.0.gem 
+```
+
+
+
+
