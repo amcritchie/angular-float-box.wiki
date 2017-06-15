@@ -98,13 +98,13 @@ You are now ready to test the gem.  `$ bundle` the application then start up the
 To minify JS, we can use a web application.  For example [https://jscompress.com/](https://jscompress.com/).  Just paste your JS, compress the code then paste it into a min file `vendor/assets/javascripts/angular-float-box.min.js`
 
 ### CSS
-To minify, run the following command from the root directory of the gem.  Make sure to update the `vendor/assets/stylesheets/angular-float-box.css.scss` and `vendor/assets/stylesheets/angular-float-box.min.css` to the appropriate paths for your assets.
+To minify SASS, run the following command from the root directory of the gem.  Make sure to update the `vendor/assets/stylesheets/angular-float-box.css.scss` and `vendor/assets/stylesheets/angular-float-box.min.css` to the appropriate paths for your assets.
 ```bash
 $ sass --watch vendor/assets/stylesheets/angular-float-box.css.scss:vendor/assets/stylesheets/angular-float-box.min.css --style compressed
 ```
 
 ### Requiring Minified Assets
-To require the minified version of the gem's assets, just add the `.min` extention before the file type.
+To require the minified version of the gem's assets, just add the `.min` extension at the end of the require lines.
 ##### JS
 ```js
 //= require angular-float-box.min
