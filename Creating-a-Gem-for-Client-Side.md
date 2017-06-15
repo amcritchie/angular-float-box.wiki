@@ -69,7 +69,7 @@ I personally like to write my CSS through SASS, so I will be using a .scss file.
 ```
 
 ## Get Working Locally
-Now that we have a basic front end gem, we can test it locally on another rails application.
+Now that we have a basic front-end gem, we can test it locally on another rails application.
 
 ### Add to Gemfile
 Open the `Gemfile` of another Rails application, and add the gem with a `path:` to the local location of the gem.
