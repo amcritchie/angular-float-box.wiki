@@ -106,6 +106,7 @@ You are now ready to test the gem.  Run `bundle` the application then start up t
 
 ### JS
 
+Note: To use the minified version of the asset in an external application, the require line needs to be changed to
 ```js
 //= require angular-float-box.min
 ```
@@ -115,6 +116,7 @@ To minify, run the following command from the root directory of the gem.  Make s
 ```bash
 $ sass --watch vendor/assets/stylesheets/angular-float-box.css.scss:vendor/assets/stylesheets/angular-float-box.min.css --style compressed
 ```
+Note: To use the minified version of the asset in an external application, the require line needs to be changed to
 ```scss
 *= require angular-float-box.min
 ```
