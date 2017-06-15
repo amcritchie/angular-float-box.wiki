@@ -20,13 +20,10 @@ Open the new directory's `name-of-gem.gemspec` file. and update the TODOs
   spec.license       = "MIT"
 ```
 
-## lib/
-
-Your core ruby code will live in the `lib/` folder.  Your app will start with a `lib/angular/float/box/version.rb` and a `lib/angular/float/box.rb`.  You will notice that hyphens in your gems name, e.g., "angular-float-box", are interpreted as sub-folders.  I don't like this structure, so I will be changing the path to my `version.rb` to `lib/float-box-angular/version.rb` and similarly change the path to my `box.rb` to `lib/angular-float-box.rb`.  If you **didn't** decide to change the folder name structure like I just did, you can ignore this next section.
-
 ## Changing Folder Structure
-To complete the change of folder structure we just did, we will have to make some changes in our application.  Your best bet is to search the directory for the old structure 
+Your core ruby code will live in the `lib/` folder.  Your app will start with a `lib/angular/float/box/version.rb` and a `lib/angular/float/box.rb`.  You will notice that hyphens in your gems name, e.g., "angular-float-box", are interpreted as sub-folders.  I don't like this structure, so I will be changing the path to my `version.rb` to `lib/float-box-angular/version.rb` and similarly change the path to my `box.rb` to `lib/angular-float-box.rb`.  If you **didn't** decide to change the folder name structure like I just did, you can ignore this section.
 
+To complete the change of folder structure we just did, we will have to make some changes in our application.  Your best bet is to search the directory for the old structure 
 ```
 cmd + shift + f: angular/float/box
 ```
@@ -36,8 +33,7 @@ cmd + shift + f: Angular::Float::Box
 ```
 Change anywhere you find this to `AngularFloatBox`
 
-
-### Set version
+## Set version
 To set the version, open the `lib/angular-float-box/version.rb` and set the version.
 ```ruby
 module AngularFloatBox
