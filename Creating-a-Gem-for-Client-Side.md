@@ -82,8 +82,20 @@ I personally like to write my CSS through SASS, so I will be using a .scss file.
 Now that we have a basic front end gem, we can test it locally on another rails application.
 
 ### Add to Gemfile
-
+Open the `Gemfile` of another Rails application, and add the gem with a `path:` to the local location of the gem.
 ```ruby
 gem 'angular-float-box', path: "/Users/alexandermcritchie/angular-float-box"
+```
+### Require JS
+```js
+//= require angular-float-box.min
+```
 
+### Require CSS
+```css
+*= require angular-float-box.min
+```
+
+```scss
+*= require angular-float-box.min
 ```
