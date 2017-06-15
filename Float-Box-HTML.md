@@ -1,3 +1,4 @@
+# Float Box HTML Structure
 ```html
 <div class="col-md-5 col-sm-2 col-xs-12 pull-right">
   <!-- float-box -->
@@ -13,14 +14,17 @@
     </div>
     <!-- float-box-container -->
     <div id="float-box-container" class="tab-content" style="height: 667px;">
+      <!-- float-box-create -->
+      <div id="float-box-create" class="tab-pane">
+        <div ng-include="'/assets/views/vendors/create.html'"></div>
+      </div>
       <!-- float-box-read -->
       <div id="float-box-read" class="tab-pane">
         <div ng-include="'/assets/views/vendors/read.html'" onload="float_box_read_partial_loaded()"></div>
       </div>
-      <!-- float-box-create -->
-      <div id="float-box-create" class="tab-pane active">
-        <div ng-if="$root.session.access.permissions.vendors.create" ng-include="'/assets/views/vendors/new.html'"></div>
-        <div ng-if="!$root.session.access.permissions.vendors.create"><h4>Your Role Lacks Permission to Create Vendors</h4></div>
+      <!-- float-box-update -->
+      <div id="float-box-update" class="tab-pane">
+        <div ng-include="'/assets/views/vendors/update.html'"></div>
       </div>
     </div>
  </div>
