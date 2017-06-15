@@ -30,8 +30,18 @@ spec.metadata['allowed_push_host'] = "https://rubygems.org"
 
 Your core ruby code will live in the `lib/` folder.  Your app will start with a `lib/angular/float/box/version.rb` and a `lib/angular/float/box.rb`.  You will notice that hyphens in your gems name, e.g., "angular-float-box", are interpreted as sub-folders.  I don't like this structure, so I will be changing the path to my `version.rb` to `lib/float-box-angular/version.rb` and similarly change the path to my `box.rb` to `lib/angular-float-box.rb`.  If you **didn't** decide to change the folder name structure like I just did, you can ignore this next section.
 
-### Changing Folder Structure
+## Changing Folder Structure
 To complete the change of folder structure we just did, we will have to make some changes in our application.  Your best bet is to search the directory for the old structure 
+
+```
+cmd + shift + f: angular/float/box
+```
+Change anywhere you find this to `angular-float-box`.  Then do one more full app search.
+```
+cmd + shift + f: Angular::Float::Box
+```
+Change anywhere you find this to `AngularFloatBox`
+
 
 ## Set version
 To set the version, open the `lib/angular-float-box/version.rb` and set the version.
@@ -43,17 +53,7 @@ end
 
 # Add JS and CSS
 
-```
-cmd + shift + f: angular/float/box
-```
-Change anywhere you find this to `angular-float-box`.  Then do one more full app search.
-```
-cmd + shift + f: Angular::Float::Box
-```
-Change anywhere you find this to `AngularFloatBox`
-
-## Adding JS and CSS
-###
+## angular-float-box.rb
 Before adding a assets, you will need to setup the Rails Engine in the `lib/angular-float-box.rb`
 ```ruby
 require "angular-float-box/version"
@@ -61,4 +61,19 @@ require "angular-float-box/version"
 module AngularFloatBox
   class Engine < ::Rails::Engine; end
 end
+```
+
+## JS
+Your JS will live in an `vendor/assets/javascripts` folder.  I like to name may assets the same as the application so when I require them in applications there is a consistency.  So for this application I will make a `vendor/assets/javascripts/angular-float-box.js`
+
+```js
+console.log('angular-float-box is running')
+```
+
+## CSS or SASS
+I personally like to write my CSS through SASS, so I will be using a .scss file.  Similar to the JS file, the scss file will live in the path `vendor/assets/stylesheets/angular-float-box.css.scss`
+```css
+.angular-float-box {
+  background-color: yellow;
+}
 ```
