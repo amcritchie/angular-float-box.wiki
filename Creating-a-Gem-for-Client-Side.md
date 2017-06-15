@@ -1,4 +1,4 @@
-# Create the Gem
+# Create
 
 Create a new gem via bundler.
 ```bash
@@ -24,4 +24,41 @@ In the `.specgem` you will also want to update the `allowed_push_host` to where 
 
 ```gemspec
 spec.metadata['allowed_push_host'] = "https://rubygems.org"
+```
+
+# lib/
+
+Your core ruby code will live in the `lib/` folder.  Your app will start with a `lib/angular/float/box/version.rb` and a `lib/angular/float/box.rb`.  You will notice that hyphens in your gems name, e.g., "angular-float-box", are interpreted as sub-folders.  I don't like this structure, so I will be changing the path to my `version.rb` to `lib/float-box-angular/version.rb` and similarly change the path to my `box.rb` to `lib/angular-float-box.rb`.  If you **didn't** decide to change the folder name structure like I just did, you can ignore this next section.
+
+### Changing Folder Structure
+To complete the change of folder structure we just did, we will have to make some changes in our application.  Your best bet is to search the directory for the old structure 
+
+## Set version
+To set the version, open the `lib/angular-float-box/version.rb` and set the version.
+```ruby
+module AngularFloatBox
+  VERSION = "0.1.0"
+end
+```
+
+# Add JS and CSS
+
+```
+cmd + shift + f: angular/float/box
+```
+Change anywhere you find this to `angular-float-box`.  Then do one more full app search.
+```
+cmd + shift + f: Angular::Float::Box
+```
+Change anywhere you find this to `AngularFloatBox`
+
+## Adding JS and CSS
+###
+Before adding a assets, you will need to setup the Rails Engine in the `lib/angular-float-box.rb`
+```ruby
+require "angular-float-box/version"
+
+module AngularFloatBox
+  class Engine < ::Rails::Engine; end
+end
 ```
