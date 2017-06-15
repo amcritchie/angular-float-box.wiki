@@ -90,7 +90,7 @@ In the other Rails application's `app/assets/stylesheets/application.css.scss` a
 ```
 
 ### Bundle
-You are now ready to test the gem.  Run `bundle` the application then start up the server.  You should now see the  gems JS and CSS running in this application.
+You are now ready to test the gem.  `$ bundle` the application then start up the server.  You should now see the  gems JS and CSS running in this application.
 
 ## Minify Assets
 
