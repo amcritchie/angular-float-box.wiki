@@ -7,7 +7,7 @@ $ bundle gem name-of-gem
 
 Open the new directory's `name-of-gem.gemspec` file. and update the TODOs
 
-```ruby
+```gemspec
   spec.name          = "angular-float-box"
   spec.version       = AngularFloatBox::VERSION
   spec.authors       = ["Alexander Mcritchie"]
