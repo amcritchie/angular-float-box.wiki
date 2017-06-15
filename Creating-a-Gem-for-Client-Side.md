@@ -78,13 +78,13 @@ gem 'angular-float-box', path: "/Users/alexandermcritchie/angular-float-box"
 ```
 
 ### Require JS
-In the other Rail's `app/assets/javascripts/application.js` add the following require
+In the other Rails application's `app/assets/javascripts/application.js` add the following require
 ```js
 //= require angular-float-box
 ```
 
 ### Require CSS
-In the other Rail's `app/assets/stylesheets/application.css.scss` add the following require
+In the other Rails application's `app/assets/stylesheets/application.css.scss` add the following require
 ```scss
 *= require angular-float-box
 ```
