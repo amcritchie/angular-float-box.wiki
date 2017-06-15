@@ -86,16 +86,26 @@ Open the `Gemfile` of another Rails application, and add the gem with a `path:` 
 ```ruby
 gem 'angular-float-box', path: "/Users/alexandermcritchie/angular-float-box"
 ```
+
 ### Require JS
+In the other Rail's `app/assets/javascripts/application.js` add the following require
 ```js
-//= require angular-float-box.min
+//= require angular-float-box
 ```
 
 ### Require CSS
-```css
-*= require angular-float-box.min
+In the other Rail's `app/assets/stylesheets/application.css.scss` add the following require
+```scss
+*= require angular-float-box
 ```
 
-```scss
-*= require angular-float-box.min
-```
+### Bundle
+You are now ready to test the gem.  Run `bundle` the application then start up the server.  You should now see the  gems JS and CSS running in this application.
+
+## Minify Assets
+
+### JS
+
+### CSS
+
+## Publish Gem
