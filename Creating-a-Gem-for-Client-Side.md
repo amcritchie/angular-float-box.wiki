@@ -116,6 +116,22 @@ To require the minified version of the gem's assets, just add the `.min` extensi
 
 ## Publish Gem
 
+### rake release
+Update the `version.rb`.
+
+Push changes to github.
+
+`$ rake release` will push the gem to your publisher.
+```bash
+AlexMcRchiesMBP:angular-float-box alexandermcritchie$ rake release
+angular-float-box 0.1.2 built to pkg/angular-float-box-0.1.2.gem.
+Tagged v0.1.2.
+Pushed git commits and tags.
+Pushed angular-float-box 0.1.2 to https://rubygems.org
+```
+
+
+
 ### Choosing a Publisher
 In the `.specgem` update the `allowed_push_host` to where you where you will be pushing your gem for publishing.  For this example, we will be publishing to [rubygems.org](rubygems.org).
 
