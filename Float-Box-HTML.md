@@ -26,8 +26,8 @@
 </div>
 ```
 
-Before we get into the building blocks of the float box, it should be noted that the height, width and positon of the float 
- box are not defined in this library.  
+Before we get into the building blocks of the float box, it should be noted that the height, width and position of the float 
+ box are not defined in this library.  The width is set in the `#float-box` element and the height is set in the `float-box-container` element.
 
 ## Width of float-box
 By default the float box fits the width of the screen on mobile, but doesn't have a fixed width.  If you look at my example above, you will notice the inline css.
