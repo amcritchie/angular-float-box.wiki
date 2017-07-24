@@ -1,6 +1,6 @@
 # Float Box HTML Structure
 ```html
-<div class="col-md-5 col-sm-2 col-xs-12 pull-right">
+<div class="col-md-5 col-sm-2 pull-right">
   <!-- float-box -->
   <div id="float-box" style="width: 457px;">
     <!-- float-box-tabs -->
@@ -35,7 +35,7 @@ By default the float box fits the width of the screen on mobile, but doesn't hav
   <!-- float-box -->
   <div id="float-box" style="width: 457px;">
 ```
-This defines a fixed width for the float-box.  In general it is better to use a class for this rather than inline css.
+This defines a fixed width for the float-box.  I used inline css to demonstrate which element the width belongs to.  In general, it is better to use a css class rather than inline css.
 
 ## Height of float-box
 Similar to width, the height of the float box needs to be set as well.  Unlike the width, the height should be defined in the float-box-container rather than the float-box itself.  I will go into the importance of the float-box-container later, but for now all you need to know is that the container is the scrollable element of the float-box
@@ -44,9 +44,9 @@ Similar to width, the height of the float box needs to be set as well.  Unlike t
     <div id="float-box-container" class="tab-content" style="height: 667px;">
 ```
 ## Position of float-box
-On a mobile screen the float-box will position itself in the center of the screen, and on md and lg widths (width < 1200px) the float-box will position itself 30px from the right side of the screen.  The purpose of this is so the float-box will float over whatever to the left of the float-box.  This may seem strange, but this functionality is for UX purposes.  In Arie's words, we don't want the float-box to snap from place to place, we want it to gradually float over what is on its right.  The premiss being that there is a table to the left of the float-box and most of the content on the right side of the table isn't as important.  You will notice that for my example I use the html below to position my float-box.
+On a mobile screen the float-box will position itself in the center of the screen, and on sm, md and lg widths (width < 767px) the float-box will position itself 30px from the right side of the screen.  The purpose of this is so the float-box will float over whatever to the left of the float-box.  This may seem strange, but this functionality is for UX purposes.  We don't want the float-box to snap from place to place, we want it to gradually float over what is on its right.  The premiss being that there is a table to the left of the float-box and most of the content on the right side of the table isn't as important.  You will notice that for my example I use the bootstrap classes below to position my float-box.
 ```html
-<div class="col-md-5 col-sm-2 col-xs-12 pull-right">
+<div class="col-md-5 col-sm-2 pull-right">
   <!-- float-box -->
   <div id="float-box" style="width: 457px;">
 ```
@@ -90,32 +90,26 @@ The float-box-container is where the height of the float-box is set and where th
     <!-- float-box-container -->
     <div id="float-box-container" class="tab-content" style="height: 667px;">
 ```
-#### #float-box-create
+#### float-box-create
 [Full Article](https://github.com/farviewsoft/planomatic-planoadmin-ng/wiki/Float-Box-Create-Page)
 
 ```html
       <!-- float-box-create -->
-      <div id="float-box-create" class="tab-pane">
-        <div ng-include="'/assets/views/create.html'" ></div>
-      </div>
+      <float-box-create class="tab-pane active" ng-include="'/assets/views/create.html'"></float-box-create>
 ```
 
-#### #float-box-read 
+#### float-box-read 
 [Full Article](https://github.com/farviewsoft/planomatic-planoadmin-ng/wiki/Float-Box-Read-Page)
 
 ```html
       <!-- float-box-read -->
-      <div id="float-box-read" class="tab-pane">
-        <div ng-include="'/assets/views/vendors/read.html'" onload="float_box_read_partial_loaded()"></div>
-      </div>
+      <float-box-read class="tab-pane" ng-include="'/assets/views/read.html'"></float-box-read>
 ```
 
-#### #float-box-update 
+#### float-box-update 
 [Full Article](https://github.com/farviewsoft/planomatic-planoadmin-ng/wiki/Float-Box-Update-Page)
 
 ```html
       <!-- float-box-update -->
-      <div id="float-box-update" class="tab-pane">
-        <div ng-include="'/assets/views/update.html'"></div>
-      </div>
+      <float-box-update class="tab-pane" ng-include="'/assets/views/update.html'"></float-box-update>
 ```
