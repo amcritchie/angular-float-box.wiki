@@ -5,29 +5,24 @@
   <div id="float-box" style="width: 457px;">
     <!-- float-box-tabs -->
     <ul id="float-box-tabs">
-      <li><a id="float-box-read-tab" data-toggle="tab" data-target="#float-box-read">Read</a></li>
-      <li><a id="float-box-create-tab" data-toggle="tab" data-target="#float-box-create">New</a></li>
+      <li><a id="float-box-create-tab" data-toggle="tab" data-target="float-box-create">Create</a></li>
+      <li><a id="float-box-read-tab" data-toggle="tab" data-target="float-box-read">Read</a></li>
+      <li><a id="float-box-update-tab" data-toggle="tab" data-target="float-box-update">Update</a></li>
     </ul>
     <!-- float-box-positioner -->
     <div id="float-box-positioner" ng-mousedown="draggable_on()">
       <a ng-if="!draggable_disabled" class="btn btn-primary float-box-positioner-btn" ng-click="draggable_off()"><i class="fa fa-location"></i></a>
     </div>
     <!-- float-box-container -->
-    <div id="float-box-container" class="tab-content" style="height: 667px;">
+    <div class="float-box-container tab-content" style="height: 500px;">
       <!-- float-box-create -->
-      <div id="float-box-create" class="tab-pane">
-        <div ng-include="'/assets/views/vendors/create.html'"></div>
-      </div>
+     <float-box-create class="tab-pane active" ng-include="'/assets/views/demos/float_box/create.html'"></float-box-create>
       <!-- float-box-read -->
-      <div id="float-box-read" class="tab-pane">
-        <div ng-include="'/assets/views/vendors/read.html'" onload="float_box_read_partial_loaded()"></div>
-      </div>
+      <float-box-read class="tab-pane" ng-include="'/assets/views/demos/float_box/read.html'"></float-box-read>
       <!-- float-box-update -->
-      <div id="float-box-update" class="tab-pane">
-        <div ng-include="'/assets/views/vendors/update.html'"></div>
-      </div>
+      <float-box-update class="tab-pane" ng-include="'/assets/views/demos/float_box/update.html'"></float-box-update>
     </div>
- </div>
+  </div>
 </div>
 ```
 
