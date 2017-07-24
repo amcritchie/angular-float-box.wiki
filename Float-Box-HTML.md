@@ -5,9 +5,9 @@
   <div id="float-box" style="width: 457px;">
     <!-- float-box-tabs -->
     <ul id="float-box-tabs">
-      <li><a id="float-box-create-tab" data-toggle="tab" data-target="float-box-create">Create</a></li>
-      <li><a id="float-box-read-tab" data-toggle="tab" data-target="float-box-read">Read</a></li>
-      <li><a id="float-box-update-tab" data-toggle="tab" data-target="float-box-update">Update</a></li>
+      <li><float-box-create-tab></float-box-create-tab></li>
+      <li><float-box-read-tab></float-box-read-tab></li>
+      <li><float-box-update-tab></float-box-update-tab></li>
     </ul>
     <!-- float-box-positioner -->
     <div id="float-box-positioner" ng-mousedown="draggable_on()">
@@ -65,9 +65,9 @@ The float-box-tabs are a set of invisible tabs that are used to navigate through
 ```html
     <!-- float-box-tabs -->
     <ul id="float-box-tabs">
-      <li><a id="float-box-read-tab" data-toggle="tab" data-target="#float-box-read">Read</a></li>
-      <li><a id="float-box-update-tab" data-toggle="tab" data-target="#float-box-update">Update</a></li>
-      <li><a id="float-box-create-tab" data-toggle="tab" data-target="#float-box-create">New</a></li>
+      <li><float-box-create-tab></float-box-create-tab></li>
+      <li><float-box-read-tab></float-box-read-tab></li>
+      <li><float-box-update-tab></float-box-update-tab></li>
     </ul>
 ```
 
